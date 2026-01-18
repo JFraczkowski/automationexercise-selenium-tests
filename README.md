@@ -28,6 +28,7 @@ The framework is designed to reflect **real-world QA Automation standards**, foc
 
 ## 📂 Project Structure
 
+```text
 automationexercise-selenium-tests
 │
 ├── pom.xml
@@ -67,6 +68,7 @@ automationexercise-selenium-tests
 │
 └── target
     └── allure-results
+```
 
 
 
